@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>Edukasi Selulitis - CelluScan</title>
+    <meta name="description"
+        content="Pelajari tentang selulitis, gejala, penyebab, dan cara pencegahannya. Edukasi kesehatan kulit dari CelluScan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="edukasi.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon-svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 10h.01"></path>
+                </svg>
+                <span class="logo-text"><span class="logo-cellu">Cellu</span><span class="logo-scan">Scan</span></span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="nav-icon">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            <polyline points="9 22 9 12 15 12 15 22" />
+                        </svg>
+                        Beranda
+                    </a></li>
+                <li><a href="screening.html" class="nav-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="nav-icon">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <line x1="16" y1="13" x2="8" y2="13" />
+                            <line x1="16" y1="17" x2="8" y2="17" />
+                            <polyline points="10 9 9 9 8 9" />
+                        </svg>
+                        Skrining AI
+                    </a></li>
+                <li><a href="edukasi.html" class="nav-link active">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="nav-icon">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                        </svg>
+                        Edukasi
+                    </a></li>
+                <li><a href="games.html" class="nav-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="nav-icon">
+                            <rect x="2" y="6" width="20" height="12" rx="2" />
+                            <line x1="6" y1="12" x2="6" y2="12" />
+                            <line x1="10" y1="12" x2="10" y2="12" />
+                            <line x1="14" y1="12" x2="14" y2="12" />
+                            <line x1="18" y1="12" x2="18" y2="12" />
+                        </svg>
+                        Games
+                    </a></li>
+            </ul>
+            <button class="dark-mode-toggle" id="darkModeToggle" aria-label="Toggle dark mode">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5" />
+                    <line x1="12" y1="1" x2="12" y2="3" />
+                    <line x1="12" y1="21" x2="12" y2="23" />
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                    <line x1="1" y1="12" x2="3" y2="12" />
+                    <line x1="21" y1="12" x2="23" y2="12" />
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+            </button>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="edu-hero">
+        <div class="edu-hero-container">
+            <h1 class="edu-hero-title">Memahami <span class="gradient-text">Selulitis</span></h1>
+            <p class="edu-hero-subtitle">Pelajari tentang gejala, penyebab, dan cara pencegahan infeksi kulit ini</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="edu-content">
+        <div class="edu-container">
+            <!-- What is Cellulitis -->
+            <div class="edu-grid">
+                <div class="info-card main-info">
+                    <div class="info-header">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                            </svg>
+                        </div>
+                        <h2 class="info-title">Apa itu Selulitis?</h2>
+                    </div>
+                    <p class="info-text">
+                        Selulitis adalah infeksi bakteri pada kulit dan jaringan di bawahnya. Infeksi ini biasanya
+                        disebabkan oleh bakteri Streptococcus atau Staphylococcus yang masuk melalui luka, retakan, atau
+                        lecet pada kulit.
+                    </p>
+                    <p class="info-text">
+                        Kondisi ini paling sering terjadi di kaki bagian bawah, meskipun bisa terjadi di bagian tubuh
+                        mana pun. Jika tidak diobati, selulitis dapat menyebar ke kelenjar getah bening dan aliran
+                        darah, menyebabkan komplikasi serius.
+                    </p>
+                </div>
+
+                <div class="info-card tips-card">
+                    <h3 class="tips-title">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        Tips Pencegahan
+                    </h3>
+                    <ul class="tips-list">
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Jaga kebersihan kulit dengan mandi teratur
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Rawat luka kecil dengan antiseptik
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Gunakan pelembab untuk mencegah kulit pecah
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Gunakan sarung tangan saat berkebun
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Segera obati infeksi jamur pada kaki
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Symptoms Section -->
+            <div class="symptoms-section">
+                <h2 class="section-heading">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                        <path d="M12 8v4" />
+                        <path d="M12 16h.01" />
+                    </svg>
+                    Gejala Umum
+                </h2>
+                <div class="symptoms-grid">
+                    <div class="symptom-card">
+                        <div class="symptom-icon red">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                            </svg>
+                        </div>
+                        <h4>Kulit Kemerahan</h4>
+                        <p>Area kulit yang merah dan menyebar</p>
+                    </div>
+                    <div class="symptom-card">
+                        <div class="symptom-icon blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h4>Pembengkakan</h4>
+                        <p>Edema pada area yang terinfeksi</p>
+                    </div>
+                    <div class="symptom-card">
+                        <div class="symptom-icon yellow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                            </svg>
+                        </div>
+                        <h4>Nyeri & Sensitif</h4>
+                        <p>Rasa sakit saat disentuh</p>
+                    </div>
+                    <div class="symptom-card">
+                        <div class="symptom-icon orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4.3 8.3a9.9 9.9 0 0 1 15.4 0" />
+                                <path d="M7 12a6 6 0 0 1 10 0" />
+                                <path d="M9.7 15.7a3 3 0 0 1 4.6 0" />
+                            </svg>
+                        </div>
+                        <h4>Hangat</h4>
+                        <p>Area terasa panas saat disentuh</p>
+                    </div>
+                    <div class="symptom-card">
+                        <div class="symptom-icon purple">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
+                            </svg>
+                        </div>
+                        <h4>Demam & Menggigil</h4>
+                        <p>Gejala sistemik infeksi</p>
+                    </div>
+                    <div class="symptom-card">
+                        <div class="symptom-icon pink">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="8" cy="8" r="3"></circle>
+                                <circle cx="16" cy="8" r="3"></circle>
+                                <circle cx="12" cy="16" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h4>Bercak/Lepuhan</h4>
+                        <p>Bintik merah atau lepuhan</p>
+                    </div>
+                    <div class="symptom-card">
+                        <div class="symptom-icon teal">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="8" cy="8" r="1.5"></circle>
+                                <circle cx="16" cy="8" r="1.5"></circle>
+                                <circle cx="8" cy="16" r="1.5"></circle>
+                                <circle cx="16" cy="16" r="1.5"></circle>
+                                <circle cx="12" cy="12" r="1.5"></circle>
+                            </svg>
+                        </div>
+                        <h4>Kulit Seperti Jeruk</h4>
+                        <p>Tekstur berlubang-lubang</p>
+                    </div>
+                    <div class="symptom-card">
+                        <div class="symptom-icon green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                            </svg>
+                        </div>
+                        <h4>Kelenjar Bengkak</h4>
+                        <p>Pembengkakan kelenjar getah bening</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skin Care Tips -->
+            <div class="care-section">
+                <div class="care-card">
+                    <div class="care-image">
+                        <svg viewBox="0 0 100 100" class="care-illustration">
+                            <circle cx="50" cy="50" r="40" fill="#00d4aa" opacity="0.1" />
+                            <path d="M50 20 L50 80 M30 40 L70 40 M35 60 L65 60" stroke="#00d4aa" stroke-width="3"
+                                fill="none" />
+                        </svg>
+                    </div>
+                    <div class="care-content">
+                        <h3>Cara Menjaga Kulit Tetap Sehat</h3>
+                        <ul>
+                            <li>Cuci tangan secara teratur dengan sabun</li>
+                            <li>Bersihkan luka dengan air bersih dan sabun</li>
+                            <li>Oleskan salep antibiotik pada luka kecil</li>
+                            <li>Tutup luka dengan perban bersih</li>
+                            <li>Hindari menggaruk gigitan serangga</li>
+                            <li>Periksa kulit secara rutin untuk tanda infeksi</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Clinical Sources -->
+            <div class="sources-section">
+                <h2 class="section-heading">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                    </svg>
+                    Sumber Informasi Klinis
+                </h2>
+                <div class="sources-grid">
+                    <a href="https://www.mayoclinic.org/diseases-conditions/cellulitis/symptoms-causes/syc-20370762"
+                        target="_blank" class="source-card">
+                        <div class="source-logo">Mayo Clinic</div>
+                        <p>Informasi lengkap tentang selulitis dari Mayo Clinic</p>
+                        <span class="source-link">Kunjungi →</span>
+                    </a>
+                    <a href="https://www.nhs.uk/conditions/cellulitis/" target="_blank" class="source-card">
+                        <div class="source-logo">NHS UK</div>
+                        <p>Panduan kesehatan dari National Health Service UK</p>
+                        <span class="source-link">Kunjungi →</span>
+                    </a>
+                    <a href="https://www.webmd.com/skin-problems-and-treatments/guide/cellulitis" target="_blank"
+                        class="source-card">
+                        <div class="source-logo">WebMD</div>
+                        <p>Artikel medis tentang selulitis dari WebMD</p>
+                        <span class="source-link">Kunjungi →</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h2 class="section-heading">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                        <line x1="12" y1="17" x2="12.01" y2="17" />
+                    </svg>
+                    Pertanyaan yang Sering Diajukan
+                </h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Apakah selulitis menular?</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                class="faq-icon">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Selulitis sendiri tidak menular secara langsung dari orang ke orang. Namun, bakteri
+                                penyebab selulitis dapat menyebar jika ada kontak langsung dengan luka terbuka orang
+                                yang terinfeksi. Penting untuk menjaga kebersihan dan menutup luka dengan perban.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Bagaimana cara mengobati selulitis?</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                class="faq-icon">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Pengobatan utama selulitis adalah dengan antibiotik yang diresepkan oleh dokter.
+                                Selain
+                                itu, penting untuk mengistirahatkan area yang terinfeksi, mengangkat bagian tubuh
+                                yang
+                                terkena (jika di kaki), dan menjaga kebersihan luka. Dalam kasus parah, mungkin
+                                diperlukan perawatan di rumah sakit dengan antibiotik intravena.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Kapan harus ke dokter?</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                class="faq-icon">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Segera hubungi dokter jika Anda mengalami: kemerahan yang menyebar dengan cepat,
+                                demam
+                                tinggi, rasa sakit yang semakin parah, atau jika Anda memiliki kondisi yang
+                                melemahkan
+                                sistem kekebalan tubuh seperti diabetes. Jika area yang terinfeksi menunjukkan
+                                tanda-tanda nekrosis (jaringan mati), segera cari pertolongan medis darurat.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Apakah selulitis bisa kambuh lagi?</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                class="faq-icon">
+                                <polyline points="6 9 12 15 18 9" />
+                            </svg>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Ya, selulitis bisa kambuh (rekurensi) terutama jika faktor risikonya tidak ditangani,
+                                seperti infeksi jamur pada kaki, pembengkakan kronis, atau jika Anda memiliki sistem
+                                kekebalan tubuh yang lemah. Pencegahan jangka panjang sangat penting untuk
+                                menghindari
+                                infeksi berulang.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo footer-logo">
+                        <svg class="logo-icon-svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 10h.01"></path>
+                        </svg>
+                        <span class="logo-text"><span class="logo-cellu">Cellu</span><span
+                                class="logo-scan">Scan</span></span>
+                    </a>
+                    <p class="footer-description">
+                        Inovasi teknologi kesehatan menggunakan GLCM dan CNN Hybrid Model untuk deteksi dini selulitis
+                        dengan akurasi tinggi.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="screening.html">Skrining AI</a></li>
+                        <li><a href="edukasi.html">Edukasi</a></li>
+                        <li><a href="games.html">Games</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                class="contact-icon">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            irhamsyahdani2@gmail.com
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                class="contact-icon">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            0895360302469
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                class="contact-icon">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            Malang, Indonesia
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-team">
+                    <h4>Tim</h4>
+                    <p class="team-name">ILY REZE</p>
+                    <p class="team-school">MAN 2 Kota Malang</p>
+                    <p class="team-code">ISPO-2026-COM-11144353</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CelluScan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="edukasi.js"></script>
+</body>
+
+</html>
